@@ -1,7 +1,7 @@
 /* Add Font */
 @font-face {
     font-family:"Shabnam-Bold";
-    src: url("../Fonts/Shabnam-Bold.ttf");
+    src: url("/Assets/Fonts/Shabnam-Bold.ttf");
 }
 *{
     font-family:"Shabnam-Bold";
