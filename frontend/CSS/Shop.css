@@ -1,0 +1,352 @@
+/* Add Font */
+@font-face {
+    font-family:"Shabnam-Bold";
+    src: url("/Assets/Fonts/Shabnam-Bold.ttf");
+}
+*{
+    font-family:"Shabnam-Bold";
+
+}
+/* reset-all-styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+  
+  button,
+  input,
+  textarea,
+  select {
+    font-size: 18px;
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  ul {
+    list-style-type: none;
+  }
+
+  /* header-styles */
+  .header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+  }
+
+  .header-logo{
+    width: 100px;
+    height: auto;
+  }
+
+  header .nav-list{
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  header #shopping-icon, #search-icon{
+    color: #000000b9;
+    font-size: 20px;
+    margin: 10px;
+  }
+
+  header .nav-links:hover{
+    color: rgb(255, 204, 0);
+    transition: color 0.3s ease;
+  }
+  
+  header #shopping-icon:hover{
+    color: rgb(255, 204, 0);
+    transition: color 0.3s ease;
+  }
+
+  header #search-icon:hover{
+    color: rgb(255, 204, 0);
+    transition: color 0.3s ease;
+  }
+
+/* Top-banner */
+
+.Top-banner-container {
+    position: relative;
+    width: 95%;
+    height: 450px;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.Top-banner-cart {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.Top-banner-cart img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 0;
+
+    opacity: 1;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.Top-banner-cart img.fade-out {
+    opacity: 0;
+}
+
+.Top-Banner-btn {
+    position: absolute;
+    top: 75%;
+    right: 75%;
+}
+
+.Top-Banner-btn {
+    margin-top: 20px;
+    padding: 10px 23px;
+    border: none;
+    border-radius: 8px;
+    background-color: #111;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.Top-Banner-btn:hover {
+    padding: 12px 25px;
+    background-color: #d9a900;
+}
+
+/* categories nav */
+
+.shop-categories {
+
+    width: 100%;
+    margin: 25px auto 35px;
+    direction: rtl;
+    display: flex;
+    justify-content: center;
+}
+
+.categories-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-bottom: 15px;
+}
+
+.category-link {
+    text-decoration: none;
+    color: #555;
+    background: #f5f5f5;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.category-link:hover {
+    background: #d9a900;
+    color: #111;
+}
+
+.category-link.active {
+    background: #d9a900;
+    color: #111;
+}
+
+.mahsolat-Section{
+  margin: 35px;
+}
+
+.mahsolat-Section-texts{
+ display: flex;
+ justify-content: space-between;
+ margin-bottom: 20px;
+}
+
+.mahsolat-Section-texts h4{
+  font-size: 20px;
+}
+
+.mahsolat-item-container {
+    display: flex;
+    padding: 0px 15px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.mahsolat-item{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+border: 1px solid rgb(241, 241, 241);
+border-radius: 15px;
+overflow: hidden;
+transition: all ease 0.3;
+margin-bottom: 15px;
+}
+
+.img-mahsolat-item img{
+  width: 270px;
+  object-fit: cover;
+  transition: transform ease 0.5s;
+}
+
+.img-mahsolat-item img:hover{
+  transform: scale(1.1);
+}
+
+.mahsolat-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 20px rgba(0, 0, 0, 0.7);
+}
+
+.txt-btn-mahsolat-item{
+  padding: 10px 20px 20px 20px ;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+align-items: center;
+gap: 10px;
+}
+
+.txt-btn-mahsolat-item .add-cart{
+  background-color: white;
+  border: 2px solid rgb(233, 233, 233);
+  border-radius: 10px;
+  padding: 10px 25px;
+  display: flex;
+ justify-content: center;
+ align-items: center;
+ gap: 20px;
+}
+
+.txt-btn-mahsolat-item .add-cart:hover{
+  padding: 10px 30px;
+  border: 2px solid rgb(206, 205, 205);
+  transition: all ease 0.3;
+}
+
+.txt-btn-mahsolat-item .add-cart p{
+  font-size: 16px;
+}
+
+.txt-btn-mahsolat-item .add-cart p:hover{
+  font-size: 17px;
+  transition: all ease 0.3;
+}
+
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    direction: rtl;
+    margin: 20px auto;
+}
+
+.page-number,.page-arrow {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #333;
+    background: #f5f5f5;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.page-number:hover,
+.page-arrow:hover {
+    background: #d9a900;
+    color: #111;
+}
+
+.page-number.active {
+    background: #d9a900;
+    color: #111;
+}
+
+.page-dots {
+    color: #888;
+    font-size: 18px;
+}
+
+
+.footer{
+  background-color: #d3d3d3;
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 20px 10px 20px;
+}
+
+.footer p{
+  font-size: 15px;
+}
+.footer h5{
+  font-size: 20px;
+}
+
+.footer .footer-aboutUs{
+  width: 210px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer .footer-aboutUs .aboutUs-icons{
+  display: flex;
+  justify-content: space-between;
+  font-size: 40px;
+}
+
+.footer .footer-CustomerService{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer .footer-CustomerService .CustomerService-txt{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer .footer-fastAccess{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer .footer-ContactInfo{
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}

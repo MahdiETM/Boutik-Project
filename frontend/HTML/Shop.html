@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fa-IR" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutik</title>
+    <link rel="stylesheet" href="../CSS/Shop.css">
+    <script src="https://kit.fontawesome.com/56c06c3d73.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!------------ header ------------>
+    <header class="header">
+
+        <!----- header-logo ----->
+
+        <div>
+            <a href="/" ><img  class="header-logo" src="/Assets/Images/Logo.png" alt="logo"></a>
+        </div>
+        
+        <!----- header-navbar ----->
+
+        <nav>
+            <ul class="nav-list">
+              <li>
+                <a href="#" class="nav-links">خانه</a>
+              </li>
+              <li>
+                <a href="#" class="nav-links">فروشگاه</a>
+              </li>
+              <li>
+                <a href="#" class="nav-links">تیشرت</a>
+              </li>
+              <li>
+                <a href="#" class="nav-links">جدیدها</a>
+              </li>
+              <li>
+                <a href="#" class="nav-links">درباره ما</a>
+              </li>
+              <li>
+                <a href="#" class="nav-links">تماس با ما</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!----- header-icons ----->
+
+          <div class="header-icons">
+            <a href="#"><i id="search-icon" class="fa fa-search" aria-hidden="true"></i></a>
+            <a href="#"><i id="shopping-icon" class="fa fa-cart-shopping"></i></a>
+          </div>
+
+    </header>
+
+    <!-------- TopBanner -------->
+    <div class="Top-banner-container">
+        <section class="Top-banner-cart">
+            <img src="/Assets/Images/TopBanner.png" alt="Top-banner" id="bannerImage">
+            <a href="index.html" class="Top-Banner-btn">برگشت به خانه ←</a>
+        </section>
+    </div>
+
+
+
+    <section class="shop-categories">
+
+        <nav class="categories-nav">
+
+            <a href="#" class="category-link active" data-filter="all">
+                همه محصولات
+            </a>
+        
+            <a href="#" class="category-link" data-filter="tshirt">
+                تیشرت
+            </a>
+        
+            <a href="#" class="category-link" data-filter="hoodie">
+                هودی
+            </a>
+        
+            <a href="#" class="category-link" data-filter="pants">
+                شلوار
+            </a>
+        
+            <a href="#" class="category-link" data-filter="shoes">
+                کفش
+            </a>
+
+            <a href="#" class="category-link" data-filter="accessories">
+                اکسسوری
+            </a>
+
+            <a href="#" class="category-link" data-filter="cap">
+                کلاه
+            </a>
+
+        </nav>
+
+    </section>
+
+    <section class="mahsolat-Section">
+
+      <div class="mahsolat-item-container">
+
+        <div class="mahsolat-item" data-category="tshirt">
+          <div class="img-mahsolat-item">
+            <img src="/Assets/Images/blackTshirt.jpg" alt="Black-Shirt">
+          </div>
+          <div class="txt-btn-mahsolat-item">
+            <p>تیشرت بالنسیاگا مشکی</p>
+            <p>590,000 تومان</p>
+            <button type="button" class="add-cart">
+              <i id="shopping-icon" class="fa fa-cart-shopping"></i>
+               <p>افزودن به سبد</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="mahsolat-item" data-category="shoes">
+          <div class="img-mahsolat-item">
+            <img src="/Assets/Images/whiteShoes.png" alt="White-Shoes">
+          </div>
+          <div class="txt-btn-mahsolat-item">
+            <p>کفش Nike Air Force 1</p>
+            <p>2,290,000 تومان</p>
+            <button type="button" class="add-cart">
+              <i id="shopping-icon" class="fa fa-cart-shopping"></i>
+               <p>افزودن به سبد</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="mahsolat-item" data-category="tshirt">
+          <div class="img-mahsolat-item">
+            <img src="/Assets/Images/whiteTshirt.jpg" alt="White-Shirt">
+          </div>
+          <div class="txt-btn-mahsolat-item">
+            <p>تیشرت The North Face</p>
+            <p>690,000 تومان</p>
+            <button type="button" class="add-cart">
+              <i id="shopping-icon" class="fa fa-cart-shopping"></i>
+               <p>افزودن به سبد</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="mahsolat-item" data-category="shoes">
+          <div class="img-mahsolat-item">
+            <img src="/Assets/Images/blackShoes.jpg" alt="Black-Shoes">
+          </div>
+          <div class="txt-btn-mahsolat-item">
+            <p>کفش Vans Old Skool</p>
+            <p>1,890,000 تومان</p>
+            <button type="button" class="add-cart">
+              <i id="shopping-icon" class="fa fa-cart-shopping"></i>
+               <p>افزودن به سبد</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="mahsolat-item" data-category="hoodie">
+          <div class="img-mahsolat-item">
+            <img src="/Assets/Images/Black-hoodie.jpg" alt="Black-Hoodie">
+          </div>
+          <div class="txt-btn-mahsolat-item">
+            <p>هودی مشکی نایک</p>
+            <p>1,590,000 تومان</p>
+            <button type="button" class="add-cart">
+              <i id="shopping-icon" class="fa fa-cart-shopping"></i>
+               <p>افزودن به سبد</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="mahsolat-item" data-category="cap">
+          <div class="img-mahsolat-item">
+            <img src="/Assets/Images/White-cap.jpg" alt="White-Cap">
+          </div>
+          <div class="txt-btn-mahsolat-item">
+            <p>کلاه سفید نایک</p>
+            <p>1,190,000 تومان</p>
+            <button type="button" class="add-cart">
+              <i id="shopping-icon" class="fa fa-cart-shopping"></i>
+               <p>افزودن به سبد</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="mahsolat-item" data-category="hoodie">
+          <div class="img-mahsolat-item">
+            <img src="/Assets/Images/White-hoodie.jpg" alt="White-Hoodie">
+          </div>
+          <div class="txt-btn-mahsolat-item">
+            <p>هودی سفید نایک</p>
+            <p>1,590,000 تومان</p>
+            <button type="button" class="add-cart">
+              <i id="shopping-icon" class="fa fa-cart-shopping"></i>
+               <p>افزودن به سبد</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="mahsolat-item" data-category="cap">
+          <div class="img-mahsolat-item">
+            <img src="/Assets/Images/Black-cap.jpg" alt="Black-Cap">
+          </div>
+          <div class="txt-btn-mahsolat-item">
+            <p>کلاه مشکی نایک</p>
+            <p>1,190,000 تومان</p>
+            <button type="button" class="add-cart">
+              <i id="shopping-icon" class="fa fa-cart-shopping"></i>
+               <p>افزودن به سبد</p>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <div class="pagination">
+
+        <a href="#" class="page-arrow">❯</a>
+
+        <a href="#" class="page-number active">1</a>
+
+        <a href="#" class="page-number">2</a>
+
+        <a href="#" class="page-number">3</a>
+
+        <span class="page-dots">...</span>
+
+        <a href="#" class="page-number">8</a>
+
+        <a href="#" class="page-arrow">❮</a>
+
+    </div>
+
+    <footer class="footer">
+
+      <section class="footer-aboutUs">
+        <h5>درباره ما</h5>
+        <p>بوتیک ارائه دهنده جدیدترین تیشرت ها و کفش های اورجینال با بهترین قیمت و کیفیت</p>
+        <div class="aboutUs-icons">
+          <i class="fa-brands fa-square-instagram"></i>
+          <i class="fa-brands fa-telegram"></i>
+          <i class="fa-brands fa-square-whatsapp"></i>
+        </div>
+      </section>
+
+      <section class="footer-CustomerService">
+        <h5>خدمات مشتریان</h5>
+        <div class="CustomerService-txt">
+          <p>پرسش های متداول</p>
+          <p>راهنمای خرید</p>
+          <p>روش های پرداخت</p>
+          <p>بازگشت و تعویض کالا</p>
+        </div>
+      </section>
+
+      <section class="footer-fastAccess">
+        <h5>دسترسی سریع</h5>
+        <div class="fastAccess-txt">
+          <p>خانه</p>
+          <p>فروشگاه</p>
+          <p>تیشرت</p>
+          <p>کفش</p>
+          <p>درباره ما</p>
+          <p>تماس با ما</p>
+        </div>
+      </section>
+
+      <section class="footer-ContactInfo">
+        <h5>اطلاعات تماس</h5>
+        <p><i class="fa-solid fa-phone"></i>021-12345678</p>
+        <p><i class="fa-solid fa-envelope"></i>info@boutik.com</p>
+        <p><i class="fa-solid fa-location-dot"></i>تهران،خیابان ولیعصر،پلاک 000</p>
+      </section>
+
+    </footer>
+
+    <script src="../JS/Shop.js"></script>
+</body>
+</html>
