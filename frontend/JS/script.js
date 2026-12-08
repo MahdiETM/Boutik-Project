@@ -3,9 +3,9 @@ let banner = document.getElementById("bannerImage");
 
 
 let images = [
-    "images/TopBanner.png",
-    "images/TopBanner2.png",
-    "images/TopBanner3.png",
+    "../Images/TopBanner.png",
+    "../Images/TopBanner2.png",
+    "../Images/TopBanner3.png",
 ];
 
 
